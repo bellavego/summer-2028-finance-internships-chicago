@@ -1,6 +1,6 @@
 # Summer 2028 Finance Internships in Chicago
 
-**28 open roles at 14 employers** · updated December 22, 2026
+**29 open roles at 15 employers** · updated December 22, 2026
 
 Summer 2028 finance internships in Chicago, mostly investment banking, for current sophomores (class of 2029).
 
@@ -20,8 +20,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 | Closes | Firm | Open postings |
 |---|---|---|
-| Jan 3, 2027 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 5 |
-| Jan 4, 2027 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 1 |
+| Jan 3, 2027 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 6 |
 | Jan 22, 2027 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 5 |
 
 Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago).
@@ -58,6 +57,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Lincoln International](https://www.bellavego.com/firms/lincoln-international?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 2028 Summer Analyst Intern / CAG | Chicago +more | 2028 Summer Intern | 2026-11-03 | [Apply](https://www.bellavego.com/jobs/lincoln-international-2028-summer-analyst-intern-cag-16e748e?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) |
 | [Lincoln International](https://www.bellavego.com/firms/lincoln-international?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 2028 Summer Analyst Intern / M&A | Chicago +more | 2028 Summer Intern | 2026-11-03 | [Apply](https://www.bellavego.com/jobs/lincoln-international-2028-summer-analyst-intern-m-a-4804e73?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) |
 | [Lazard](https://www.bellavego.com/firms/lazard/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 2028 Summer Analyst - Chicago Healthcare | Chicago | 2028 Summer Intern | 2026-10-23 | [Apply](https://www.bellavego.com/jobs/lazard-2028-summer-analyst-chicago-healthcare-606a42d?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) |
+| Harris Associates | 2028 Summer Equity Research Internship | Chicago | 2028 Summer Intern | 2026-10-06 | [Apply](https://www.bellavego.com/jobs/harris-associates-2028-summer-equity-research-internship-6964e4f?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) |
 
 ## How this list works
 
