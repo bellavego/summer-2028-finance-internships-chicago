@@ -1,6 +1,6 @@
 # Summer 2028 Finance Internships in Chicago
 
-**29 open roles at 15 employers** · updated December 22, 2026
+**29 open roles at 15 employers** · updated December 23, 2026
 
 Summer 2028 finance internships in Chicago, mostly investment banking, for current sophomores (class of 2029).
 
