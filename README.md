@@ -1,12 +1,12 @@
 # Summer 2028 Finance Internships in Chicago
 
-**29 open roles at 15 employers** · updated December 23, 2026
+**30 open roles at 16 employers** · updated December 23, 2026
 
 Summer 2028 finance internships in Chicago, mostly investment banking, for current sophomores (class of 2029).
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** BMO Capital Markets (11), William Blair (4), Lincoln International (2), CIBC (1), Macquarie (1), Solomon Partners (1), Moelis (1), Citigroup (1)
+**Most openings right now:** BMO Capital Markets (11), William Blair (4), Lincoln International (2), CIBC (1), Macquarie (1), Readystate Asset Management (1), Solomon Partners (1), Moelis (1)
 
 **[Summer 2028 internship tracker](https://www.bellavego.com/summer-2028-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago)**: every bank and fund with a summer 2028 role on our board, with closing dates, pay and cities in one table.
 
@@ -20,6 +20,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 | Closes | Firm | Open postings |
 |---|---|---|
+| Dec 31, 2026 | [Piper Sandler](https://www.bellavego.com/firms/piper-sandler/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 1 |
 | Jan 3, 2027 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 6 |
 | Jan 22, 2027 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 5 |
 
@@ -31,6 +32,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 |---|---|---|---|---|---|
 | [CIBC](https://www.bellavego.com/firms/cibc/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 2028 Investment Banking Summer Analyst - Industrials (Chicago) | Chicago | 2028 Summer Intern | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/cibc-2028-investment-banking-summer-analyst-industrials-chicago-93976d4?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) |
 | [Macquarie](https://www.bellavego.com/firms/macquarie?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 2028 Macquarie Capital Summer Internship Program - Technology and Services | Chicago | 2028 Summer Intern | 2026-12-08 | [Apply](https://www.bellavego.com/jobs/macquarie-2028-macquarie-capital-summer-internship-program-technology-and-servic-93685a1?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) |
+| Readystate Asset Management | Investment Intern (Summer 2028) | Chicago | 2028 Summer Intern | 2026-12-07 | [Apply](https://www.bellavego.com/jobs/readystate-asset-management-investment-intern-summer-2028-5584774?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) |
 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | Corporate Banking US Diversified Corporate & Leveraged Banking Analyst Summer 2028 - Chica | Chicago | 2028 Summer Intern | 2026-12-07 | [Apply](https://www.bellavego.com/jobs/bmo-capital-markets-corporate-banking-us-diversified-corporate-leveraged-banking-analyst-s-5c136d5?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) |
 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | Corporate Banking Treasury & Payment Solutions Analyst Summer 2028 - Chicago | Chicago | 2028 Summer Intern | 2026-12-07 | [Apply](https://www.bellavego.com/jobs/bmo-capital-markets-corporate-banking-treasury-payment-solutions-analyst-summer-2028-chica-ef3bf8c?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) |
 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | Corporate Banking Global Trade Analyst Summer 2028 - Chicago | Chicago | 2028 Summer Intern | 2026-12-07 | [Apply](https://www.bellavego.com/jobs/bmo-capital-markets-corporate-banking-global-trade-analyst-summer-2028-chicago-7af3e10?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) |
