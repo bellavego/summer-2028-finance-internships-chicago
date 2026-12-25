@@ -2,7 +2,7 @@
 
 Summer 2028 finance internships in Chicago, mostly investment banking, for current sophomores (class of 2029).
 
-**30 open postings from 16 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago)
+**30 open postings from 16 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago)
 
 Jump to: [Closing soonest](#closing-soonest)
 
