@@ -45,6 +45,7 @@ Jump to: [Closing soonest](#closing-soonest)
 |---|---|---|
 | Dec 31, 2026 | [Piper Sandler](https://www.bellavego.com/firms/piper-sandler/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 1 |
 | Jan 3, 2027 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 6 |
+| Jan 3, 2027 | [William Blair](https://www.bellavego.com/firms/william-blair/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 3 |
 | Jan 22, 2027 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago) | 5 |
 
 Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago).
