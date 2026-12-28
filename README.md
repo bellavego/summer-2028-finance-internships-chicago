@@ -6,7 +6,7 @@ Summer 2028 finance internships in Chicago, mostly investment banking, for curre
 
 **Every job here is free today.** When a new one is posted, members see its employer and link 3 days before it is free here: [see the matching page on BellAveGo](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-new). Membership is a 7-day trial, card needed, then $17 a month.
 
-**30 open postings from 16 employers on our board** · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.search)
+**30 open postings from 16 employers on our board** · updated December 27, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.search)
 
 **Employers with the most open roles:** BMO Capital Markets (11), William Blair (4), Lincoln International (2). 23 postings state pay and 15 state a closing date.
 
