@@ -31,6 +31,8 @@ Jump to: [More closing dates](#more-closing-dates)
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships-chicago/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -92,7 +94,7 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 ## Related lists
 
 - [Summer 2028 Finance Internships](../../../summer-2028-finance-internships)
-- [2027 Finance New Grad and Entry-Level Jobs](../../../finance-new-grad-2027)
+- [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](../../../finance-new-grad-2027)
 - [Entry-Level Investment Banking Jobs](../../../entry-level-investment-banking-jobs)
 - [Summer 2028 Investment Banking Internships](../../../summer-2028-investment-banking-internships)
 - [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
