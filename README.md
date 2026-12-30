@@ -4,7 +4,7 @@
 
 Summer 2028 finance internships in Chicago, mostly investment banking, for current sophomores (class of 2029).
 
-**28 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-search).
+**28 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-search).
 
 Jump to: [More closing dates](#more-closing-dates)
 
