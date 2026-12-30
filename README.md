@@ -4,7 +4,7 @@
 
 Summer 2028 finance internships in Chicago, mostly investment banking, for current sophomores (class of 2029).
 
-**28 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-search).
+**28 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-search).
 
 Jump to: [More closing dates](#more-closing-dates)
 
@@ -87,7 +87,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.answers).
 
-Every posting in this list is free to open. As of December 29, 2026, [Summer 2028 Finance Internships](../../../summer-2028-finance-internships) has 14 new ones that are members-only for their first 3 days.
+Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.trial). 7-day trial, card needed, then $17 a month; cancel before day 7 and you pay nothing.
 
 ## Related lists
 
