@@ -6,6 +6,8 @@ Summer 2028 finance internships in Chicago, mostly investment banking, for curre
 
 **28 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [More closing dates](#more-closing-dates)
 
 **Closing in the next 7 days (10 jobs)**
@@ -23,9 +25,9 @@ Jump to: [More closing dates](#more-closing-dates)
 - [Corporate Banking US Diversified Corporate & Leveraged Banking Analyst Summer…](https://www.bellavego.com/jobs/bmo-capital-markets-corporate-banking-us-diversified-corporate-leveraged-banking-analyst-s-5c136d5?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-free) · BMO Capital Markets · Chicago, IL · posted Dec 7
 - [2028 Investment Banking Summer Analyst Program - Chicago](https://www.bellavego.com/jobs/solomon-partners-2028-investment-banking-summer-analyst-program-chicago-0b72ab5?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-free) · Solomon Partners · Chicago, IL · posted Dec 2
 
-**Every job on this list is free today.** Members see the next ones 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-new). 7-day trial, card needed, then $17 a month.
+**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.top-new). Sign in with Google, no card.
 
-**Closest lists:** [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships)
+**Closest lists:** [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago)
 
 **28 open postings from 15 employers on our board**.
 
@@ -87,7 +89,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.trial). 7-day trial, card needed, then $17 a month; cancel before day 7 and you pay nothing.
+Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2028-summer/chicago?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.trial). Free with a Google account, no card.
 
 ## Related lists
 
