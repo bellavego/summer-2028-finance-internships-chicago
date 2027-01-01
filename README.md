@@ -22,13 +22,9 @@ Summer 2028 finance internships in Chicago, mostly investment banking, for curre
 
 **Closest lists:** [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago)
 
-**[What graduation date do summer 2028 finance internships require?](https://www.bellavego.com/answers/summer-2028-internship-graduation-date?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.answer)** For a summer 2028 finance or investment banking internship, employers usually want a graduation date of December 2028 to June 2029, which is the class of 2029.
-
-**28 open postings from 15 employers on our board**.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships-chicago/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**[What graduation date do summer 2028 finance internships require?](https://www.bellavego.com/answers/summer-2028-internship-graduation-date?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.answer)** For a summer 2028 finance or investment banking internship, employers usually want a graduation date of December 2028 to June 2029, which is the class of 2029.
 
 | Employer | Role | Location | Pay per year | Posted | Link |
 |---|---|---|---|---|---|
@@ -60,6 +56,12 @@ Summer 2028 finance internships in Chicago, mostly investment banking, for curre
 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.firm) | [Notre Dame Summer 2028 Internship - Investment Banking](https://www.bellavego.com/jobs/bmo-capital-markets-notre-dame-summer-2028-internship-investment-banking-d40b045?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.role) · **closes Jan 3** | Chicago, IL +1 | $110K | Nov 22 | [Apply](https://www.bellavego.com/jobs/bmo-capital-markets-notre-dame-summer-2028-internship-investment-banking-d40b045?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.apply) |
 | [Lazard](https://www.bellavego.com/firms/lazard/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.firm) | [2028 Summer Analyst - Chicago Healthcare](https://www.bellavego.com/jobs/lazard-2028-summer-analyst-chicago-healthcare-606a42d?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.role) | Chicago, IL |  | Oct 23 | [Apply](https://www.bellavego.com/jobs/lazard-2028-summer-analyst-chicago-healthcare-606a42d?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.apply) |
 | [Harris Associates](https://www.bellavego.com/firms/harris-associates?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.firm) | [2028 Summer Equity Research Internship](https://www.bellavego.com/jobs/harris-associates-2028-summer-equity-research-internship-6964e4f?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.role) | Chicago, IL | $100K | Oct 6 | [Apply](https://www.bellavego.com/jobs/harris-associates-2028-summer-equity-research-internship-6964e4f?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-chicago&utm_content=summer-2028-finance-internships-chicago.apply) |
+
+## This list in numbers
+
+**28 open postings from 15 employers on our board**.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships-chicago/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
